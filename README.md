@@ -1,1 +1,2 @@
 # Top-Instagram-influencer-
+This project analyzes a dataset of top Instagram influencers to uncover insights about their followers, engagement rates, influence scores, and post activity. Using Python, Pandas, Seaborn, Matplotlib, and Scikit-learn, it performs data cleaning, exploratory data analysis (EDA), and predictive modeling to visualize trends and identify top-performing influencers. The project helps understand how engagement and popularity metrics contribute to influencer impact, making it useful for social media analytics, marketing, and influencer research.
